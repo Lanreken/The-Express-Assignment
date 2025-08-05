@@ -1,0 +1,40 @@
+[
+  {
+    "id": "55c38ede-119e-4fc5-a5e0-2d2b29c3f14f",
+    "name": "Adelugba Lanre",
+    "age": 25,
+    "gender": "Female",
+    "role": "student",
+    "isMarried": false
+  },
+  {
+    "id": "37ef0094-64d7-4be1-90ea-bf628245520f",
+    "name": "Chisom Ken",
+    "age": 27,
+    "gender": "Male",
+    "role": "student",
+    "isMarried": false
+  },
+  {
+    "id": "81a37ad7-0060-4795-ae23-fb1e8f1e9b86",
+    "name": "Johnson Favour",
+    "age": 20,
+    "gender": "Non Binary",
+    "role": "student",
+    "isMarried": false
+  },
+  {
+    "id": "47edaf16-9190-4aa2-8021-8731464d4b76",
+    "name": "Mrs Olanrewaju Precious",
+    "age": 38,
+    "isMarried": true
+  },
+  {
+    "id": "bf942719-1562-4daf-a2bd-e2c3559623d0",
+    "name": "Olanrewaju Ajao",
+    "age": 20,
+    "gender": "Male",
+    "role": "student",
+    "isMarried": true
+  }
+]
